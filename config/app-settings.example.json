@@ -1,0 +1,6 @@
+{
+  "COSMOS_ENDPOINT": "https://taskcosmos15904.documents.azure.com:443/",
+  "COSMOS_KEY": "<ROTATED_OR_REDACTED_KEY>",
+  "ALLOWED_ORIGIN": "https://proud-mushroom-0614c8b1e.5.azurestaticapps.net",
+  "SCM_DO_BUILD_DURING_DEPLOYMENT": "true"
+}
