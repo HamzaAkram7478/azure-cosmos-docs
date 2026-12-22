@@ -18,4 +18,4 @@ Deployment notes, configuration examples, troubleshooting records, and verificat
 - `docs/07-cleanup-and-costs.md`
 
 ## Screenshots
-See `images/README.md` and `images/01-ui-crud.png`, `images/02-devtools-network.png`, `images/03-cosmos-data-explorer.png`.
+See `images/README.md` and `images/01-cosmos-crud.png` through `images/06-cosmos-crud.png`.
